@@ -156,7 +156,7 @@ export function HomePage() {
 
   return (
     <div className="page home-page">
-      <SiteHeader nav />
+      <SiteHeader />
 
       <main className="lp">
         {/* ── Hero ─────────────────────────────────────────────────────── */}
